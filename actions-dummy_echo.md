@@ -1,4 +1,4 @@
-docs/actions-dummy_echo.md## actions-dummy echo
+## actions-dummy echo
 
 says something
 

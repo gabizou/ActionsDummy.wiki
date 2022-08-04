@@ -1,4 +1,4 @@
-docs/actions-dummy.md## actions-dummy
+## actions-dummy
 
 A dummy command
 
